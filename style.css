@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.contener{
+    max-width: 1134px;
+    margin: 0 auto;
+}
+
+.father{
+    background-color: #EAEAEA;
+    padding-inline: 12px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #000000;
+    padding-top: 12px;
+}
+
+.logo_div{
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.logo{
+    cursor: pointer;
+}
+
+.hdr_text{
+    font-size: 18px;
+}
+
+.nav_list{
+    list-style: none;
+    display: flex;
+    font-size: 24px;
+    gap: 25px;
+}
+
+.nav_list li{
+    color: #000000;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+
+.nav_list li:active{
+    transform: scale(1.5);
+    transition: 0.3s;
+}
+
+.black{
+    width: 1110px;
+    height: 200px;
+    border-radius: 30px;
+    margin: 30px 0 30px 200px;
+    background-color: #000000;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 3px 3px 3px 3px #0000001A;
+}
+
+.hdr_img{
+    width: 321px;
+}
+
+.tittle{
+    color: #838383;
+    font-size: 20px;
+    margin: 30px 0 20px 125px;
+}
+
+.cards{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.card{
+    width: 340px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    box-shadow: 3px 3px 3px 3px #0000001A;
+    position: relative;
+}
+
+.heart{
+    position: absolute;
+    top: 15px;
+    left: 22px;
+    cursor: pointer;
+
+}
+
+#img_plus{
+    width: 210px;
+}
+
+.phone{
+    width: 151px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.name{
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.name:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.cena_div{
+    display: flex;
+    gap: 110px;
+    margin-block: 54px 25px;
+}
+
+#cena_div{
+    display: flex;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.cena{
+    font-size: 18px;
+    color: #FFA542;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cena:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+
+.s_cena{
+    color: #DF6464;
+    font-weight: bold;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.s_cena:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.sena{
+    text-decoration: line-through;
+    color: #AAAAAA;
+    text-decoration: line-through;
+    text-decoration-color: #DF6464;
+    font-weight: bold;
+}
+
+.plus{
+    color: rgb(240, 31, 31);    
+}
+
+.star{
+    font-size: 17px;
+    color: #838383;
+    cursor: pointer;
+}
+
+.apple{
+    font-size: 30px;
+}
+
+.footer{
+    background-color: #FFFFFF;
+    width: 1270px;
+    height: 149px;
+    margin-left: 120px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    box-shadow: 3px 3px 3px 3px #0000001A;
+    margin-top: 45PX;
+}
+
+.footer_list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 19px;
+    list-style: none;
+}
+
+.footer_list li{
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer_list li:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.about{
+    align-items: center;
+}
+
+.service{
+    font-size: 19px;
+    margin-bottom: 35px;
+}
+
+.globus{
+    color: #838383;
+}
+
+.yellow{
+    color: #FFA542;
+    font-weight: bold;
+}
+
+.launguage{
+    display: flex;
+    list-style: none;
+    font-size: 19px;
+    gap: 12px;
+}
+
+.launguage li{
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.launguage li:hover{
+    transform: scale(1.3);
+    transition: 0.3s;
+}
+
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    list-style: none;
+    font-size: 30px;
+}
+
+.icons li{
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icons li:hover{
+    transform: scale(1.3);
+    transition: 0.3s;
+}
