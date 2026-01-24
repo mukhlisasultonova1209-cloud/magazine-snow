@@ -1,22 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- css -->
     <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
+    <canvas id="snow"></canvas>
+
     <contener class="contener">
         <div class="father">
             <!-- HEADER -->
             <header>
                 <nav class="nav">
                     <div class="logo_div">
-                    <h1 class="logo">QPICK</h1>
-                    <p class="hdr_text">Выбрать модель телефона</p>
+                        <h1 class="logo">QPICK</h1>
+                        <p class="hdr_text">Выбрать модель телефона</p>
                     </div>
                     <ul class="nav_list">
                         <li class="r_heart"><i class="fa-regular fa-heart"></i></li>
@@ -34,9 +40,10 @@
 
             <!-- SECTION -->
 
-             <section class="sctn">
+            <section class="sctn">
 
                 <!-- CARD1 -->
+                 <div id="card1">       
                 <p class="tittle">Чехлы</p>
                 <div class="cards">
                     <div class="card">
@@ -54,32 +61,33 @@
                         <h3 class="name">Кожаные</h3>
                     </div>
                 </div>
+                </div>
 
                 <!-- CARD2 -->
-
+                <div id="card2">
                 <p class="tittle">Наушники</p>
                 <div class="cards">
                     <div class="card">
                         <p class="heart"><i class="fa-regular fa-heart"></i></p>
                         <img src="./assets/apple.png" alt="img" class="phone">
                         <div class="star_div">
-                        <div class="cena_div">
-                        <h3 class="name">Apple BYZ S852I</h3>
-                        <p class="cena">2927 ₸</p>
-                        </div>
-                        <p class="star"><i class="fa-solid fa-star" style="color: #FFD43B;"></i> 4.7</p>
+                            <div class="cena_div">
+                                <h3 class="name">Apple BYZ S852I</h3>
+                                <p class="cena">2927 ₸</p>
+                            </div>
+                            <p class="star"><i class="fa-solid fa-star" style="color: #FFD43B;"></i> 4.7</p>
                         </div>
                     </div>
 
                     <div class="card">
-                        <p class="heart"><i class="fa-solid fa-heart"></i></p>
+                        <p class="heart"><i class="fa-regular fa-heart"></i></p>
                         <img src="./assets/naushniki.png" alt="img" class="phone">
                         <div class="star_div">
-                        <div class="cena_div">
-                        <h3 class="name">Apple EarPods</h3>
-                        <p class="cena">2327 ₸</p>
-                        </div>
-                        <p class="star"><i class="fa-solid fa-star" style="color: #FFD43B;"></i> 4.5</p>
+                            <div class="cena_div">
+                                <h3 class="name">Apple EarPods</h3>
+                                <p class="cena">2327 ₸</p>
+                            </div>
+                            <p class="star"><i class="fa-solid fa-star" style="color: #FFD43B;"></i> 4.5</p>
                         </div>
                     </div>
 
@@ -87,17 +95,18 @@
                         <p class="heart"><i class="fa-regular fa-heart"></i></p>
                         <img src="./assets/aerbods.png" alt="img" class="phone">
                         <div class="star_div">
-                        <div class="cena_div">
-                        <h3 class="name">Apple EarPods</h3>
-                        <p class="cena">2327 ₸</p>
-                        </div>
-                        <p class="star"><i class="fa-solid fa-star" style="color: #FFD43B;"></i> 4.5</p>
+                            <div class="cena_div">
+                                <h3 class="name">Apple EarPods</h3>
+                                <p class="cena">2327 ₸</p>
+                            </div>
+                            <p class="star"><i class="fa-solid fa-star" style="color: #FFD43B;"></i> 4.5</p>
                         </div>
                     </div>
                 </div>
+                </div>
 
                 <!-- CARD3 -->
-
+                <div id="card3">
                 <div class="cards">
                     <div class="card">
                         <p class="heart"><i class="fa-regular fa-heart"></i></p>
@@ -139,9 +148,10 @@
                         </div>
                     </div>
                 </div>
+                </div>
 
                 <!-- CARD4 -->
-
+                <div id="card4">
                 <p class="tittle">Беспроводные наушники</p>
                 <div class="cards">
                     <div class="card">
@@ -182,6 +192,7 @@
                     </div>
                 </div>
              </section>
+             </div>
 
              <!-- FOOTER -->
               <footer class="footer">
