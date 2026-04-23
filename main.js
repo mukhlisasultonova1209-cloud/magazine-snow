@@ -64,7 +64,7 @@ window.addEventListener("resize", () => {
 let hearts = document.querySelectorAll(".heart i");
 
 hearts.forEach(function(heart){
- heart.addEventListener("click", function () {
+  heart.addEventListener("click", function () {
   heart.classList.toggle("fa-solid");
   heart.classList.toggle("fa-regular");
 });
